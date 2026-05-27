@@ -1,0 +1,28 @@
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Build output ---
+out/
+
+# --- VS Code ---
+.vscode-test/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- IDE ---
+*.iml
+.idea/
+.vscode/settings.json
+
+# --- Packaged extension ---
+*.vsix
+
+# --- Generated artifacts ---
+generate-icon.js

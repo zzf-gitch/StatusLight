@@ -1,0 +1,10 @@
+.vscode/**
+.gitignore
+.vscode-test/**
+src/**
+node_modules/**
+.git/**
+tsconfig.json
+**/*.ts
+**/*.map
+generate-icon.js
